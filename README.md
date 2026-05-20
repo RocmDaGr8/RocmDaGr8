@@ -3,7 +3,7 @@
 Cybersecurity student at Rowan University (BA Computing & Informatics, GPA 3.72).
 Building toward a career in Blue Team + Offensive Security.
 
-📍 Glassboro, NJ | 📧 rocmthapa215@gmail.com
+📍 Glassboro, NJ | 📧 bhatta45@students.rowan.edu
 
 ---
 
